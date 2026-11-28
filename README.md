@@ -13,7 +13,7 @@ This is an early test version. Mods are an early-access part of Claude Code, so 
 At the prompt of a Claude Code terminal session:
 
 ```
-/plugin install seconds --marketplace Flowstateofmind/seconds
+/plugin install seconds --marketplace NeuroCanvas/seconds
 ```
 
 Answer `y` to add the marketplace, then press Enter to choose the user scope.
@@ -21,10 +21,10 @@ Answer `y` to add the marketplace, then press Enter to choose the user scope.
 From a shell:
 
 ```
-claude plugin install seconds --marketplace Flowstateofmind/seconds
+claude plugin install seconds --marketplace NeuroCanvas/seconds
 ```
 
-In the desktop app: click + next to the prompt box, then Plugins, Add marketplace with `Flowstateofmind/seconds`, then Add plugin.
+In the desktop app: click + next to the prompt box, then Plugins, Add marketplace with `NeuroCanvas/seconds`, then Add plugin.
 
 ## Use
 
