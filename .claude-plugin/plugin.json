@@ -1,6 +1,6 @@
 {
   "name": "seconds",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Seconds: your own focus above the prompt in Claude Code, with a card that changes with every message, and a call back when a long answer is ready.",
   "types": "./types/index.d.ts",
   "author": {

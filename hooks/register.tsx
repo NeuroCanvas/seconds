@@ -130,7 +130,24 @@ const saveCards = async (
 
 const openPane = async ($: EngineInterface, which: Tab): Promise<void> => {
   await update($, tab, () => which)
-  await $.ui.open({ id: ABOUT, title: 'Seconds' })
+
+  // Never fail silently: say why the pane did not show.
+  try {
+    // A pane that is still open somewhere out of sight would only be
+    // retitled by a new open, so close it first and open it afresh.
+    const isOpen = (await $.ui.panes()).some(pane => pane.id === ABOUT)
+
+    if (isOpen) await $.ui.close({ id: ABOUT })
+
+    const opened = await $.ui.open({ id: ABOUT, title: 'Seconds' })
+
+    if (!opened.isPlaced) {
+      await $.ui.toast(`Seconds: settings could not be shown (${opened.reason})`)
+    }
+  } catch (error) {
+    const why = error instanceof Error ? error.message : String(error)
+    await $.ui.toast(`Seconds: settings could not open (${why})`)
+  }
 }
 
 const setFocus = async ($: EngineInterface, text: string): Promise<void> => {
