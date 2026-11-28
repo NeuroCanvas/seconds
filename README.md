@@ -34,6 +34,11 @@ In the desktop app: click + next to the prompt box, then Plugins, Add marketplac
 - **Call back:** after a wait of 20 seconds or longer you get a notification naming your focus.
 - **Check in:** `/seconds` shows how quickly you came back after waiting, per day.
 
+<p>
+  <img src="cards.png" width="380" alt="The Your cards tab: each question card with on, edit and remove">
+  <img src="guide.png" width="380" alt="The Guide tab: why Seconds exists, how it works, and how to get the most out of it">
+</p>
+
 ## Privacy
 
 Seconds keeps your focus, your cards and the wait times on your own computer. It does not read your prompts or Claude's answers, and it sends nothing anywhere.
