@@ -79,7 +79,9 @@ Seconds turns that gap around. Each wait becomes a small moment of *second atten
 - **Make the cards yours.** Under **Your cards** you switch cards off, rewrite them, or add questions in your own words.
 - **Check in now and then.** \`/seconds\` shows how quickly you come back after waiting.
 
-Everything stays on your computer.`
+Everything stays on your computer.
+
+Made by Max at Neuro Canvas, AI and Notion consulting. [neurocanvas.ai](https://neurocanvas.ai)`
 
 const pad = (n: number): string => (n < 10 ? `0${n}` : `${n}`)
 

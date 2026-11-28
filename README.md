@@ -51,4 +51,6 @@ After a week of use, three things are worth knowing:
 - Does it bring you back to what you were doing, or does it feel like an interruption?
 - What is missing, and what could go?
 
-Made by [Neuro Canvas](https://neurocanvas.ai).
+## Who made this
+
+Seconds is made by Max at Neuro Canvas. I help businesses work calmly and clearly with AI and Notion. Curious what that could look like for you? [neurocanvas.ai](https://neurocanvas.ai)
