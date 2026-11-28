@@ -1,5 +1,7 @@
 # Seconds — return to what matters
 
+![The Seconds banner above the prompt in Claude Code: the slogan, a question card, and your own focus in bold](screenshot.png)
+
 A mod for Claude Code. It puts a small banner above the prompt with the focus you chose in your own words, and a card with a question that changes with every message. When a long answer is ready, it calls you back to your focus.
 
 Every time you wait for an answer, your attention is up for grabs. Seconds turns that gap into a small moment of choosing your direction again.
