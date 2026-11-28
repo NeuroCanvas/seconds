@@ -1,0 +1,13 @@
+{
+  "name": "seconds",
+  "description": "Seconds: your own focus above the prompt in Claude Code.",
+  "owner": {
+    "name": "Neuro Canvas"
+  },
+  "plugins": [
+    {
+      "name": "seconds",
+      "source": "./"
+    }
+  ]
+}

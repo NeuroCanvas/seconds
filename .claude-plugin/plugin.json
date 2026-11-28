@@ -1,0 +1,10 @@
+{
+  "name": "seconds",
+  "version": "0.1.0",
+  "description": "Seconds: your own focus above the prompt in Claude Code, with a card that changes with every message, and a call back when a long answer is ready.",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "Neuro Canvas",
+    "url": "https://neurocanvas.ai"
+  }
+}
